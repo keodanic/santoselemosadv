@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+/* Paleta Prussian Navy, Warm Ivory & Champagne (DESIGN.md, Seção 4) */
+@theme {
+  --color-ivory: #f8f6f1;
+  --color-porcelain: #fdfcfa;
+  --color-linen-border: #e6e1d6;
+  --color-pearl: #efebe2;
+  --color-navy: #112238;
+  --color-navy-2: #182e4b;
+  --color-navy-deep: #0c1828;
+  --color-champagne: #c4a267;
+  --color-champagne-hover: #d6b882;
+  --color-brass: #96753d;
+
+  --color-ink: #112238;
+  --color-body: #3a4654;
+  --color-meta: #687380;
+  --color-ink-dark: #f8f6f1;
+  --color-body-dark: #cfd7e2;
+  --color-meta-dark: #93a3b8;
+
+  --font-serif: var(--font-spectral), Georgia, serif;
+  --font-sans: var(--font-manrope), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+html {
+  color-scheme: only light;
+  background: #f8f6f1;
+  scroll-padding-top: 120px;
+}
+
+body {
+  background: #f8f6f1;
+  color: #3a4654;
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+/* Regra anti-slop: parágrafos e itens de lista sempre legíveis e sem tracking negativo */
+p,
+li {
+  letter-spacing: normal;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background: #c4a267;
+  color: #112238;
+}
+
+:focus-visible {
+  outline: 2px solid #c4a267;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
